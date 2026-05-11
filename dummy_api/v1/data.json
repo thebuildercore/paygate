@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "metadata": {
+    "provider": "PayGate Premium Data Services",
+    "timestamp": "2026-05-11T13:38:00Z"
+  },
+  "data": {
+    "location": "Bhagalpur, Bihar",
+    "temperature": "32°C",
+    "humidity": "45%",
+    "condition": "Clear Sky - Optimal for Solar Compute"
+  }
+}
