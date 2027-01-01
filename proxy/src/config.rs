@@ -2,7 +2,6 @@ use anyhow::{Context, Result};
 use serde::{Deserialize, Serialize};
 use std::{collections::HashMap, env, time::Duration};
 
-/// Top-level gateway configuration.
 /// Loaded once at startup from environment variables + optional config file.
 #[derive(Debug, Clone)]
 pub struct Config {
